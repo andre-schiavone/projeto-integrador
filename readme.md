@@ -8,13 +8,15 @@
 
 npm install
 
-4. Coloque a sua senha no campo DB_PASSWORD=sua_senha do .env
+4. Execute a query da /database
 
-5. Rode o servidor:
+5. Coloque a sua senha no campo DB_PASSWORD=sua_senha do .env
+
+6. Rode o servidor:
 
 node server.js
 
-6. Abra o index.html com Live Server
+7. Abra o index.html com Live Server
 
 OBS: 
 - Para checar se o config existe, acesse: http://localhost:3000/config 
