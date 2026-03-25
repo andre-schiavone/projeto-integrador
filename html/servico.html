@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://kit.fontawesome.com/8f81b1075d.js" crossorigin="anonymous"></script>
+    <script src="../js/app.js" defer></script>
+    <title>Adicionar serviço</title>
+</head>
+<body>
+    <div class = "background">
+        <div class = "nav-container">
+            <form class="setup-form item" style="display: none;">
+                <h2>Você é nova por aqui?</h2>
+                <span>Precisamos que você informe os dados a seguir:</span>
+                <div class="field-container">
+                    <div class="field item">
+                        <label>Custo de mão de obra:</label>
+                        <div class="input-group">
+                            <span>R$</span>
+                            <input type="text" id="mao-obra" required>
+                        </div>  
+                    </div>
+
+                    <div class="field item">
+                        <label>Margem de lucro (%):</label>
+                        <div class="input-group">
+                            <input type="number" id="margem" required>
+                            <span>%</span>
+                        </div>
+                    </div>
+
+                    <div class="field item">
+                        <label>Custo de aluguel:</label>
+                        <div class="input-group">
+                            <span>R$</span>
+                            <input type="text" id="aluguel" required>
+                        </div>
+                    </div>
+
+                    <div class="field item">
+                        <label>Clientes por semana:</label>
+                        <div class="input-group">
+                            <i class="fa-solid fa-person"></i>
+                            <input type="number" id="clientes" required>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit">Salvar</button>
+            </form>
+            <form class="servico-form item">
+                <h2>Novo Serviço</h2>
+
+                <div class="servico-container item">
+                    <div class="field item">
+                        <label>Nome do serviço:</label>
+                        <input type="text" id="nome-servico" required>
+                    </div>
+
+                <div class="produto-container item">
+                    <h3>Produtos</h3>
+
+                    <div class="lista-produtos-container">
+
+                    </div>
+
+                    <button type="button" onclick="addProduto()">+ Adicionar Produto</button>
+                </div>
+
+                </div>
+
+                <button type="submit">Calcular preço</button>
+
+                <div id="resultado"></div>
+            </form>
+        </div>    
+    </div>
+</body>
+</html>

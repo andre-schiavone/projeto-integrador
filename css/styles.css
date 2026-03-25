@@ -1,0 +1,177 @@
+*{
+    color: #fafafa;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+span{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.background{
+    height: 100vh;
+    background-color: #078a9b;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.nav-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #08c7e0;
+    width:50%;
+    min-height: 50%;
+    margin: 0 auto;
+    text-align: center;
+    border-radius: 10px;
+    padding: 4rem;
+}
+
+button{
+    background-color: #07a1b6;
+    padding: 1rem;
+    border: 2px solid #078a9b;
+    border-radius: 10px;
+    font-size: 22px;
+    transition: 0.5s;
+    margin: 0.5rem;
+}
+
+button:hover{
+    cursor: pointer;
+    background-color: #08c7e0;
+    border-color: #52e5f8;
+    text-shadow: #80f0ff 1px 1px 5px;
+}
+
+a{
+    font-style: none;
+    text-decoration: none;
+}
+
+.item{
+    flex: 1;
+}
+
+.setup-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.field-container{
+    background-color: #01a4b9bb;
+    border-radius: 15px;
+    width: 100%;
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-center;
+    padding: 1.5rem;
+    text-wrap: nowrap;
+}
+
+.field{
+    font-weight: 500;
+    text-wrap: nowrap;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.5s;
+    width: 80%;
+}
+
+
+input{
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid #fafafa;
+    flex: 1;
+    padding: 3px;
+    margin: 3px;
+}
+
+input:focus{
+    outline: none;
+}
+
+input::placeholder {
+  color: #ffffff;
+}
+
+.field input:hover{
+    appearance: none;
+}
+
+/* Remover setinhas chatas */
+/* Chrome, Edge, Safari */
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.input-group{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 200px;
+    
+}
+
+.input-group:hover span{
+    color: #002f35;
+}
+
+.input-group:hover i{
+    color: #002f35;
+}
+
+.input-group:hover input{
+    border-bottom: 1px solid #002f35;
+}
+
+.input-group span{
+    font-size: 18px;
+}
+
+.servico-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+}
+.servico-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+}
+
+.servico-container .field{
+    gap: 1rem;
+}   
+
+.produto-container{
+    font-size: 20px;
+    width: 100%;
+}
